@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-**\<h1 align="center">Sarthak Khairate\</h1>
+<h1 align="center">Sarthak Khairate\</h1>
 
 \<p align="center">
 &#x20; Full Stack Java Developer | Backend Engineer | AI Enthusiast
