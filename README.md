@@ -13,13 +13,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1 align="center">Sarthak Khairate\</h1>
+<h1 align="center">Sarthak Khairate</h1>
 
-\<p align="center">
+<p align="center">
 &#x20; Full Stack Java Developer | Backend Engineer | AI Enthusiast
-&#x20; \<br/>\<br/>
+&#x20; <br/><br/>
 &#x20; Java 21 • Spring Boot • Spring AI • Hibernate • REST APIs • React • MySQL
-\</p>
+</p>
 
 ---
 
@@ -144,21 +144,21 @@ Creating end-to-end applications by integrating modern frontend technologies wit
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SarthakKhairate&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=SarthakKhairate\&show_icons=true\&theme=github_dark\&hide_border=true)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-stats.vercel.app/api?username=SarthakKhairate&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=SarthakKhairate\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.demolab.com?user=SarthakKhairate&theme=github-dark&hide_border=true](https://github-readme-streak-stats.demolab.com?user=SarthakKhairate\&theme=github-dark\&hide_border=true)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-streak-stats.demolab.com?user=SarthakKhairate&theme=github-dark&hide_border=true](https://github-readme-streak-stats.demolab.com?user=SarthakKhairate\&theme=github-dark\&hide_border=true)" />
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SarthakKhairate&bg_color=0d1117&color=58a6ff&line=3fb950&point=ffffff&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SarthakKhairate\&bg_color=0d1117\&color=58a6ff\&line=3fb950\&point=ffffff\&hide_border=true)" width="100%" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://github-readme-activity-graph.vercel.app/graph?username=SarthakKhairate&bg_color=0d1117&color=58a6ff&line=3fb950&point=ffffff&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SarthakKhairate\&bg_color=0d1117\&color=58a6ff\&line=3fb950\&point=ffffff\&hide_border=true)" width="100%" />
+</p>
 
 ---
 
@@ -173,14 +173,14 @@ Creating end-to-end applications by integrating modern frontend technologies wit
 
 ## 🔗 Let's Connect
 
-\<p align="left">
-&#x20; 💼 LinkedIn: \<a href="[https://linkedin.com/in/sarthak-khairate](https://linkedin.com/in/sarthak-khairate)">Sarthak Khairate\</a>
-&#x20; \<br/>
-&#x20; 📧 Email: sarthak.offcl01\@gmail.com
-&#x20; \<br/>
-&#x20; 💻 GitHub: \<a href="[https://github.com/SarthakKhairate](https://github.com/SarthakKhairate)">SarthakKhairate\</a>
-\</p>
+<p align="left">
+&#x20; 💼 LinkedIn: <a href="[https://linkedin.com/in/sarthak-khairate](https://linkedin.com/in/sarthak-khairate)">Sarthak Khairate\</a>
+&#x20; <br/>
+&#x20; 📧 Email: sarthak.offcl01@gmail.com
+&#x20; <br/>
+&#x20; 💻 GitHub: <a href="[https://github.com/SarthakKhairate](https://github.com/SarthakKhairate)">SarthakKhairate</a>
+</p>
 
 ---
 
-\<p align="center">   \<i>Building. Breaking. Learning. Improving.\</i> \</p>
+<p align="center">   <i>Building. Breaking. Learning. Improving.\</i> </p>
